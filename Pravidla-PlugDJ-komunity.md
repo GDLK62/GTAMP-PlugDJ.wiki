@@ -1,3 +1,4 @@
+![](https://www.gta-multiplayer.cz/images/banner_1200x240.png)
 Administrátoři odstraní nebo přeskočí skladby podle vlastního uvážení dle těchto pravidel.
 Píseň musí vyhovovat všem pravidlům, aby byla přijatelná.
 
