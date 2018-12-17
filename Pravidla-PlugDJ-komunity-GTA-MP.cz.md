@@ -1,6 +1,5 @@
 ![](https://www.gta-multiplayer.cz/images/banner_1200x240.png)
 
-
 # **Pravidla písniček**
 Administrátoři odstraní nebo přeskočí skladby podle vlastního uvážení dle těchto pravidel.
 Píseň musí vyhovovat všem pravidlům, aby byla přijatelná.
@@ -27,7 +26,7 @@ Mohou být vydány jednotlivé tresty za nedodržení pokynů. Členové AT maj�
 _Jsme tady, abychom se bavili v komunitě a společně poslouchali hudbu. Nejsme tady, abychom se hádali o pravidlech nebo v nich našli díru._
 _Členové AT mají pravomoc vydávat varování pro něco, i když to není zahrnuto do pravidel. Ignorování upozornění může mít za následek trest podle uvažení._
 
-**Prosím, zdržte se některého z následujících kroků:**
+## **Prosím, zdržte se některého z následujících kroků:**
 
 - Přehrávání skladby, která nesplňuje pravidla skladby.
 - Požádat o přeskočení jakékoliv skladby. 
