@@ -20,7 +20,7 @@ Píseň musí vyhovovat všem pravidlům, aby byla přijatelná.
 - Skladby, které budou mít dvojnásobný počet mehů než wootů, budou přeskočeny.
 
 
-Pokyny pro komunitu
+**# Pokyny pro komunitu**
 Mohou být vydány jednotlivé tresty za nedodržení pokynů. Členové AT mají výslovné uvážení k tomu, aby o tom věnovali svůj názor.
 
 _Jsme tady, abychom se bavili v komunitě a společně poslouchali hudbu. Nejsme tady, abychom se hádali o pravidlech nebo v nich našli díru._
