@@ -44,4 +44,7 @@ _Členové AT mají pravomoc vydávat varování pro něco, i když to není zah
 - Propagovat jiné komunity nebo SA-MP servery jiné než GTA-Multiplayer.cz
 - Používání více účtů a získávání výhody tím, že budete hrát více skladeb.
 
+Přidání rozšíření RCS: https://rcs.radiant.dj/install
+rychlý návod: https://youtu.be/MZikoPQK-MQ
+
 _Pravidla sestavil GDLK, dne 17.12.2018_
