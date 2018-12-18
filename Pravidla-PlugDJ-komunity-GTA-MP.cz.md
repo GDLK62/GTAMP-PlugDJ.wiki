@@ -38,6 +38,7 @@ _Členové AT mají pravomoc vydávat varování pro něco, i když to není zah
 - Žádat o osobní informace.
 - Předstírání ostatních uživatelů nebo Botů.
 - Obtěžování ostatních uživatelů.
+- Žebrání a vynucovaní posílání Plug bodů
 - Používání automatizovaných textových robotů nebo skriptů (script na automatické wootování (např. RCS) je povolen)
 - Navádět ostatní uživatele do porušování pravidel.
 - Propagovat jiné komunity nebo SA-MP servery jiné než GTA-Multiplayer.cz
